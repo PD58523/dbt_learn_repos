@@ -1,0 +1,1 @@
+select * from demo_db.staging.raw_customers

@@ -159,3 +159,721 @@ Happy modeling!
 [0m16:40:05.783641 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1090d59a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b98ec60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a2c2f90>]}
 [0m16:40:05.785105 [debug] [MainThread]: Flushing usage events
 [0m16:40:05.984893 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:55:12.445583 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a2c0e00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c58ffe0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c58fef0>]}
+
+
+============================== 14:55:12.448044 | 6c004497-ed9c-4536-a20f-2e1bd9d20593 ==============================
+[0m14:55:12.448044 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m14:55:12.448264 [debug] [MainThread]: running dbt with arguments {'empty': 'None', 'printer_width': '80', 'no_print': 'None', 'target_path': 'None', 'write_json': 'True', 'fail_fast': 'False', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'cache_selected_only': 'False', 'use_colors': 'True', 'indirect_selection': 'eager', 'quiet': 'False', 'debug': 'False', 'hints_enabled': 'True', 'static_parser': 'True', 'warn_error': 'None', 'log_path': '/Users/padmaja/Documents/dbt_learn/dbt_learn_repos/logs', 'version_check': 'True', 'log_format': 'default', 'log_cache_events': 'False', 'maximum_seed_size_mib': '1', 'introspect': 'True', 'send_anonymous_usage_stats': 'True', 'profiles_dir': '/Users/padmaja/.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True'}
+[0m14:55:12.448405 [debug] [MainThread]: Tracking: tracking
+[0m14:55:12.454925 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m14:55:12.455062 [info ] [MainThread]: python version: 3.12.16
+[0m14:55:12.455161 [info ] [MainThread]: python path: /Users/padmaja/Documents/dbt_learn/dbtenv/bin/python3.12
+[0m14:55:12.455250 [info ] [MainThread]: os info: macOS-26.7.1-arm64-arm-64bit
+[0m14:55:12.540501 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m14:55:12.540705 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m14:55:12.540802 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m14:55:12.586047 [info ] [MainThread]: Using profiles dir at /Users/padmaja/.dbt
+[0m14:55:12.586223 [info ] [MainThread]: Using profiles.yml file at /Users/padmaja/.dbt/profiles.yml
+[0m14:55:12.586329 [info ] [MainThread]: Using dbt_project.yml file at /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/dbt_project.yml
+[0m14:55:12.586678 [info ] [MainThread]: adapter type: snowflake
+[0m14:55:12.586797 [info ] [MainThread]: adapter version: 1.12.5
+[0m14:55:12.620426 [info ] [MainThread]: Configuration:
+[0m14:55:12.620568 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m14:55:12.620669 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m14:55:12.620766 [info ] [MainThread]: Required dependencies:
+[0m14:55:12.620908 [debug] [MainThread]: Executing "git --help"
+[0m14:55:12.634611 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m14:55:12.634933 [debug] [MainThread]: STDERR: "b''"
+[0m14:55:12.635032 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m14:55:12.635136 [info ] [MainThread]: Connection:
+[0m14:55:12.635245 [info ] [MainThread]:   account: KDJTLDO-GG47615
+[0m14:55:12.635329 [info ] [MainThread]:   user: PADMAJA
+[0m14:55:12.635408 [info ] [MainThread]:   database: DEMO_DB
+[0m14:55:12.635483 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m14:55:12.635564 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m14:55:12.635637 [info ] [MainThread]:   schema: PUBLIC
+[0m14:55:12.635711 [info ] [MainThread]:   authenticator: None
+[0m14:55:12.635782 [info ] [MainThread]:   oauth_client_id: None
+[0m14:55:12.635857 [info ] [MainThread]:   query_tag: None
+[0m14:55:12.635931 [info ] [MainThread]:   client_session_keep_alive: False
+[0m14:55:12.636003 [info ] [MainThread]:   host: None
+[0m14:55:12.636079 [info ] [MainThread]:   port: None
+[0m14:55:12.636151 [info ] [MainThread]:   proxy_host: None
+[0m14:55:12.636225 [info ] [MainThread]:   proxy_port: None
+[0m14:55:12.636297 [info ] [MainThread]:   protocol: None
+[0m14:55:12.636369 [info ] [MainThread]:   connect_retries: 1
+[0m14:55:12.636441 [info ] [MainThread]:   connect_timeout: None
+[0m14:55:12.636513 [info ] [MainThread]:   retry_on_database_errors: False
+[0m14:55:12.636588 [info ] [MainThread]:   retry_all: False
+[0m14:55:12.636659 [info ] [MainThread]:   insecure_mode: False
+[0m14:55:12.636731 [info ] [MainThread]:   reuse_connections: True
+[0m14:55:12.636805 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m14:55:12.636876 [info ] [MainThread]:   workload_identity_provider: None
+[0m14:55:12.636949 [info ] [MainThread]:   workload_identity_entra_resource: None
+[0m14:55:12.637022 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m14:55:12.637232 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m14:55:12.691289 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m14:55:12.692900 [debug] [MainThread]: Using snowflake connection "debug"
+[0m14:55:12.693012 [debug] [MainThread]: On debug: select 1 as id
+[0m14:55:12.693095 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m14:55:14.285789 [debug] [MainThread]: SQL status: SUCCESS 1 in 1.592 seconds
+[0m14:55:14.288251 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m14:55:14.288839 [info ] [MainThread]: [32mAll checks passed![0m
+[0m14:55:14.303602 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": true, "command_wall_clock_time": 1.9033732, "process_in_blocks": "0", "process_kernel_time": 0.147191, "process_mem_max_rss": "158089216", "process_out_blocks": "0", "process_user_time": 0.715858}
+[0m14:55:14.305354 [debug] [MainThread]: Command `dbt debug` succeeded at 14:55:14.305207 after 1.91 seconds
+[0m14:55:14.305775 [debug] [MainThread]: Connection 'debug' was left open.
+[0m14:55:14.306063 [debug] [MainThread]: On debug: Close
+[0m14:55:14.427166 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b2ca2d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c88b6e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10dbe82c0>]}
+[0m14:55:14.428591 [debug] [MainThread]: Flushing usage events
+[0m14:55:14.704683 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:18:28.812742 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107c42f60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109dc1d90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109dc1a60>]}
+
+
+============================== 16:18:28.815293 | 4fb61bec-5ebf-474a-9aca-74f91d59bc4d ==============================
+[0m16:18:28.815293 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m16:18:28.815535 [debug] [MainThread]: running dbt with arguments {'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'debug': 'False', 'hints_enabled': 'True', 'profiles_dir': '/Users/padmaja/.dbt', 'quiet': 'False', 'cache_selected_only': 'False', 'introspect': 'True', 'write_json': 'True', 'no_print': 'None', 'empty': 'False', 'version_check': 'True', 'log_format': 'default', 'invocation_command': 'dbt run --select my_first_dbt_model', 'maximum_seed_size_mib': '1', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'printer_width': '80', 'send_anonymous_usage_stats': 'True', 'use_experimental_parser': 'False', 'warn_error': 'None', 'static_parser': 'True', 'use_colors': 'True', 'fail_fast': 'False', 'partial_parse': 'True', 'log_path': '/Users/padmaja/Documents/dbt_learn/dbt_learn_repos/logs', 'target_path': 'None'}
+[0m16:18:28.815698 [debug] [MainThread]: Tracking: tracking
+[0m16:18:28.906021 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m16:18:28.906273 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m16:18:28.906379 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m16:18:28.996603 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '4fb61bec-5ebf-474a-9aca-74f91d59bc4d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a7aab10>]}
+[0m16:18:29.018383 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '4fb61bec-5ebf-474a-9aca-74f91d59bc4d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109ded9a0>]}
+[0m16:18:29.019062 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m16:18:29.071194 [debug] [MainThread]: checksum: 21f657eaad30640defcbb93b5fa054c08a73a45fc3235f6eda1f59162b8fdcf5, vars: {}, profile: dbt_learn_repos, target: dev, version: 1.13.0b1
+[0m16:18:29.071612 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m16:18:29.071763 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '4fb61bec-5ebf-474a-9aca-74f91d59bc4d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a1be630>]}
+[0m16:18:29.631209 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '4fb61bec-5ebf-474a-9aca-74f91d59bc4d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b8f9190>]}
+[0m16:18:29.666968 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/manifest.json
+[0m16:18:29.668077 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/semantic_manifest.json
+[0m16:18:29.677150 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/osi_document.json
+[0m16:18:29.684620 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '4fb61bec-5ebf-474a-9aca-74f91d59bc4d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bb06270>]}
+[0m16:18:29.684801 [info ] [MainThread]: Found 3 models, 4 data tests, 563 macros
+[0m16:18:29.684916 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '4fb61bec-5ebf-474a-9aca-74f91d59bc4d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ba1fa10>]}
+[0m16:18:29.685529 [info ] [MainThread]: 
+[0m16:18:29.685652 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m16:18:29.685746 [info ] [MainThread]: 
+[0m16:18:29.685932 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m16:18:29.686243 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_DEMO_DB'
+[0m16:18:29.691652 [debug] [ThreadPool]: Using snowflake connection "list_DEMO_DB"
+[0m16:18:29.691812 [debug] [ThreadPool]: On list_DEMO_DB: show terse schemas in database DEMO_DB
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "dbt_learn_repos", "target_name": "dev", "connection_name": "list_DEMO_DB"} */
+[0m16:18:29.691917 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m16:18:31.367398 [debug] [ThreadPool]: SQL status: SUCCESS 6 in 1.675 seconds
+[0m16:18:31.381392 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_DEMO_DB, now list_DEMO_DB_PUBLIC)
+[0m16:18:31.394026 [debug] [ThreadPool]: Using snowflake connection "list_DEMO_DB_PUBLIC"
+[0m16:18:31.394460 [debug] [ThreadPool]: On list_DEMO_DB_PUBLIC: show objects in DEMO_DB.PUBLIC
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "dbt_learn_repos", "target_name": "dev", "connection_name": "list_DEMO_DB_PUBLIC"} */;
+[0m16:18:31.484575 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.090 seconds
+[0m16:18:31.493966 [debug] [ThreadPool]: Using snowflake connection "list_DEMO_DB_PUBLIC"
+[0m16:18:31.494426 [debug] [ThreadPool]: On list_DEMO_DB_PUBLIC: show user functions in DEMO_DB.PUBLIC
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "dbt_learn_repos", "target_name": "dev", "connection_name": "list_DEMO_DB_PUBLIC"} */
+[0m16:18:32.695868 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 1.201 seconds
+[0m16:18:32.701029 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '4fb61bec-5ebf-474a-9aca-74f91d59bc4d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106f208c0>]}
+[0m16:18:32.708549 [debug] [Thread-1 (]: Began running node model.dbt_learn_repos.my_first_dbt_model
+[0m16:18:32.709225 [info ] [Thread-1 (]: 1 of 1 START sql table model PUBLIC.my_first_dbt_model ......................... [RUN]
+[0m16:18:32.709716 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_DEMO_DB_PUBLIC, now model.dbt_learn_repos.my_first_dbt_model)
+[0m16:18:32.710022 [debug] [Thread-1 (]: Began compiling node model.dbt_learn_repos.my_first_dbt_model
+[0m16:18:32.716403 [debug] [Thread-1 (]: Writing injected SQL for node "model.dbt_learn_repos.my_first_dbt_model"
+[0m16:18:32.717696 [debug] [Thread-1 (]: Began executing node model.dbt_learn_repos.my_first_dbt_model
+[0m16:18:32.776929 [debug] [Thread-1 (]: Writing runtime sql for node "model.dbt_learn_repos.my_first_dbt_model"
+[0m16:18:32.777691 [debug] [Thread-1 (]: Using snowflake connection "model.dbt_learn_repos.my_first_dbt_model"
+[0m16:18:32.777858 [debug] [Thread-1 (]: On model.dbt_learn_repos.my_first_dbt_model: create or replace transient table DEMO_DB.PUBLIC.my_first_dbt_model
+    
+    
+    
+    
+    
+
+    as (/*
+    Welcome to your first dbt model!
+    Did you know that you can also configure models directly within SQL files?
+    This will override configurations stated in dbt_project.yml
+
+    Try changing "table" to "view" below
+*/
+
+
+
+with source_data as (
+
+    select 1 as id
+    union all
+    select null as id
+
+)
+
+select *
+from source_data
+
+/*
+    Uncomment the line below to remove records with null `id` values
+*/
+
+-- where id is not null
+    )
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "dbt_learn_repos", "target_name": "dev", "node_id": "model.dbt_learn_repos.my_first_dbt_model"} */;
+[0m16:18:33.872544 [debug] [Thread-1 (]: SQL status: SUCCESS 2 in 1.094 seconds
+[0m16:18:33.894475 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '4fb61bec-5ebf-474a-9aca-74f91d59bc4d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108b73530>]}
+[0m16:18:33.895020 [info ] [Thread-1 (]: 1 of 1 OK created sql table model PUBLIC.my_first_dbt_model .................... [[32mSUCCESS 2[0m in 1.18s]
+[0m16:18:33.895413 [debug] [Thread-1 (]: Finished running node model.dbt_learn_repos.my_first_dbt_model
+[0m16:18:33.896270 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m16:18:33.896424 [debug] [MainThread]: Connection 'model.dbt_learn_repos.my_first_dbt_model' was left open.
+[0m16:18:33.896565 [debug] [MainThread]: On model.dbt_learn_repos.my_first_dbt_model: Close
+[0m16:18:34.166930 [info ] [MainThread]: 
+[0m16:18:34.167925 [info ] [MainThread]: Finished running 1 table model in 0 hours 0 minutes and 4.48 seconds (4.48s).
+[0m16:18:34.168973 [debug] [MainThread]: Command end result
+[0m16:18:34.205719 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/manifest.json
+[0m16:18:34.207130 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/semantic_manifest.json
+[0m16:18:34.208263 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/osi_document.json
+[0m16:18:34.212047 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/run_results.json
+[0m16:18:34.212213 [info ] [MainThread]: 
+[0m16:18:34.212416 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m16:18:34.212547 [info ] [MainThread]: 
+[0m16:18:34.212706 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+[0m16:18:34.215199 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 5.4407377, "process_in_blocks": "0", "process_kernel_time": 0.2048, "process_mem_max_rss": "176685056", "process_out_blocks": "0", "process_user_time": 1.530431}
+[0m16:18:34.215626 [debug] [MainThread]: Command `dbt run` succeeded at 16:18:34.215570 after 5.44 seconds
+[0m16:18:34.215825 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108ba2e70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108ba0e00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107ef5e80>]}
+[0m16:18:34.216002 [debug] [MainThread]: Flushing usage events
+[0m16:18:34.479531 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:00:24.962119 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10abdaae0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bb41d60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bb41910>]}
+
+
+============================== 18:00:24.964657 | 1f0906e9-9077-4037-87d2-9c7bf9985961 ==============================
+[0m18:00:24.964657 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m18:00:24.964894 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'debug': 'False', 'log_format': 'default', 'profiles_dir': '/Users/padmaja/.dbt', 'no_print': 'None', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'warn_error': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'empty': 'False', 'target_path': 'None', 'cache_selected_only': 'False', 'indirect_selection': 'eager', 'use_colors': 'True', 'hints_enabled': 'True', 'partial_parse': 'True', 'write_json': 'True', 'printer_width': '80', 'version_check': 'True', 'maximum_seed_size_mib': '1', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'invocation_command': 'dbt run --select raw_customers', 'quiet': 'False', 'log_path': '/Users/padmaja/Documents/dbt_learn/dbt_learn_repos/logs'}
+[0m18:00:24.965047 [debug] [MainThread]: Tracking: tracking
+[0m18:00:25.055160 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m18:00:25.055378 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m18:00:25.055477 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m18:00:25.146417 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '1f0906e9-9077-4037-87d2-9c7bf9985961', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bbbff20>]}
+[0m18:00:25.167114 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '1f0906e9-9077-4037-87d2-9c7bf9985961', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bdb39e0>]}
+[0m18:00:25.167692 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m18:00:25.216147 [debug] [MainThread]: checksum: 21f657eaad30640defcbb93b5fa054c08a73a45fc3235f6eda1f59162b8fdcf5, vars: {}, profile: dbt_learn_repos, target: dev, version: 1.13.0b1
+[0m18:00:25.310220 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m18:00:25.310388 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m18:00:25.310477 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m18:00:25.313817 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '1f0906e9-9077-4037-87d2-9c7bf9985961', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c44fda0>]}
+[0m18:00:25.357550 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/manifest.json
+[0m18:00:25.358766 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/semantic_manifest.json
+[0m18:00:25.369060 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/osi_document.json
+[0m18:00:25.373877 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '1f0906e9-9077-4037-87d2-9c7bf9985961', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d5042f0>]}
+[0m18:00:25.374028 [info ] [MainThread]: Found 3 models, 4 data tests, 563 macros
+[0m18:00:25.374141 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '1f0906e9-9077-4037-87d2-9c7bf9985961', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d2290d0>]}
+[0m18:00:25.374349 [warn ] [MainThread]: [[33mWARNING[0m]: The selection criterion 'raw_customers' does not match any enabled nodes
+[0m18:00:25.374771 [warn ] [MainThread]: [[33mWARNING[0m]: Nothing to do. Try checking your model configs and model specification args
+[0m18:00:25.375536 [debug] [MainThread]: Command end result
+[0m18:00:25.389021 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/manifest.json
+[0m18:00:25.389898 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/semantic_manifest.json
+[0m18:00:25.390565 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/osi_document.json
+[0m18:00:25.391758 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/run_results.json
+[0m18:00:25.393487 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 0.47113404, "process_in_blocks": "0", "process_kernel_time": 0.172969, "process_mem_max_rss": "149733376", "process_out_blocks": "0", "process_user_time": 0.796992}
+[0m18:00:25.393725 [debug] [MainThread]: Command `dbt run` succeeded at 18:00:25.393693 after 0.47 seconds
+[0m18:00:25.393861 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bb41910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ba76f60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d2e6630>]}
+[0m18:00:25.393984 [debug] [MainThread]: Flushing usage events
+[0m18:00:25.684520 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:01:24.451517 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108ff99a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a249f10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a249be0>]}
+
+
+============================== 18:01:24.453972 | 07fa73fa-d58f-4868-b85d-480390e5aff8 ==============================
+[0m18:01:24.453972 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m18:01:24.454216 [debug] [MainThread]: running dbt with arguments {'log_cache_events': 'False', 'version_check': 'True', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'write_json': 'True', 'indirect_selection': 'eager', 'log_format': 'default', 'maximum_seed_size_mib': '1', 'empty': 'False', 'profiles_dir': '/Users/padmaja/.dbt', 'use_colors': 'True', 'introspect': 'True', 'no_print': 'None', 'cache_selected_only': 'False', 'warn_error': 'None', 'printer_width': '80', 'quiet': 'False', 'hints_enabled': 'True', 'target_path': 'None', 'invocation_command': 'dbt run --select raw_customers', 'debug': 'False', 'use_experimental_parser': 'False', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'log_path': '/Users/padmaja/Documents/dbt_learn/dbt_learn_repos/logs'}
+[0m18:01:24.454365 [debug] [MainThread]: Tracking: tracking
+[0m18:01:24.543541 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m18:01:24.543762 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m18:01:24.543861 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m18:01:24.632146 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '07fa73fa-d58f-4868-b85d-480390e5aff8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ac32270>]}
+[0m18:01:24.652403 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '07fa73fa-d58f-4868-b85d-480390e5aff8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109058d40>]}
+[0m18:01:24.652935 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m18:01:24.700810 [debug] [MainThread]: checksum: 21f657eaad30640defcbb93b5fa054c08a73a45fc3235f6eda1f59162b8fdcf5, vars: {}, profile: dbt_learn_repos, target: dev, version: 1.13.0b1
+[0m18:01:24.794923 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 1 files added, 0 files changed.
+[0m18:01:24.795155 [debug] [MainThread]: Partial parsing: added file: dbt_learn_repos://models/example/raw_customers.sql
+[0m18:01:24.893076 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '07fa73fa-d58f-4868-b85d-480390e5aff8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bd78a10>]}
+[0m18:01:24.925385 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/manifest.json
+[0m18:01:24.926546 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/semantic_manifest.json
+[0m18:01:24.935978 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/osi_document.json
+[0m18:01:24.941642 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '07fa73fa-d58f-4868-b85d-480390e5aff8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bdc94c0>]}
+[0m18:01:24.941804 [info ] [MainThread]: Found 4 models, 4 data tests, 563 macros
+[0m18:01:24.941923 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '07fa73fa-d58f-4868-b85d-480390e5aff8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bd7bc80>]}
+[0m18:01:24.942435 [warn ] [MainThread]: [[33mWARNING[0m]: Nothing to do. Try checking your model configs and model specification args
+[0m18:01:24.942632 [debug] [MainThread]: Command end result
+[0m18:01:24.955695 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/manifest.json
+[0m18:01:24.956505 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/semantic_manifest.json
+[0m18:01:24.957129 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/osi_document.json
+[0m18:01:24.958294 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/run_results.json
+[0m18:01:24.960351 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 0.54463166, "process_in_blocks": "0", "process_kernel_time": 0.167793, "process_mem_max_rss": "155271168", "process_out_blocks": "0", "process_user_time": 0.874182}
+[0m18:01:24.960609 [debug] [MainThread]: Command `dbt run` succeeded at 18:01:24.960573 after 0.54 seconds
+[0m18:01:24.960743 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108ff99a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bdd8680>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ba777d0>]}
+[0m18:01:24.960860 [debug] [MainThread]: Flushing usage events
+[0m18:01:25.168313 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:03:44.451083 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a8c1a00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bf01dc0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bf01a60>]}
+
+
+============================== 18:03:44.453623 | 87366a95-5194-4dff-9813-8f4894501fcd ==============================
+[0m18:03:44.453623 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m18:03:44.453877 [debug] [MainThread]: running dbt with arguments {'use_experimental_parser': 'False', 'use_colors': 'True', 'quiet': 'False', 'target_path': 'None', 'log_format': 'default', 'no_print': 'None', 'introspect': 'True', 'maximum_seed_size_mib': '1', 'warn_error': 'None', 'fail_fast': 'False', 'printer_width': '80', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'debug': 'False', 'log_path': '/Users/padmaja/Documents/dbt_learn/dbt_learn_repos/logs', 'profiles_dir': '/Users/padmaja/.dbt', 'write_json': 'True', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'invocation_command': 'dbt run --select /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/models/example/raw_customers.sql', 'hints_enabled': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'static_parser': 'True', 'empty': 'False'}
+[0m18:03:44.454028 [debug] [MainThread]: Tracking: tracking
+[0m18:03:44.533677 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m18:03:44.533899 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m18:03:44.534003 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m18:03:44.624509 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '87366a95-5194-4dff-9813-8f4894501fcd', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c8e6270>]}
+[0m18:03:44.644847 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '87366a95-5194-4dff-9813-8f4894501fcd', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c4c81d0>]}
+[0m18:03:44.645355 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m18:03:44.691836 [debug] [MainThread]: checksum: 21f657eaad30640defcbb93b5fa054c08a73a45fc3235f6eda1f59162b8fdcf5, vars: {}, profile: dbt_learn_repos, target: dev, version: 1.13.0b1
+[0m18:03:44.784887 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m18:03:44.785058 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m18:03:44.785145 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m18:03:44.788515 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '87366a95-5194-4dff-9813-8f4894501fcd', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d462210>]}
+[0m18:03:44.832507 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/manifest.json
+[0m18:03:44.834146 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/semantic_manifest.json
+[0m18:03:44.844589 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/osi_document.json
+[0m18:03:44.849988 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '87366a95-5194-4dff-9813-8f4894501fcd', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d6846e0>]}
+[0m18:03:44.850156 [info ] [MainThread]: Found 4 models, 4 data tests, 563 macros
+[0m18:03:44.850280 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '87366a95-5194-4dff-9813-8f4894501fcd', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d5e51f0>]}
+[0m18:03:44.850487 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Non-relative patterns are unsupported
+[0m18:03:44.853347 [error] [MainThread]: Traceback (most recent call last):
+  File "/Users/padmaja/Documents/dbt_learn/dbtenv/lib/python3.12/site-packages/dbt/cli/requires.py", line 211, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/padmaja/Documents/dbt_learn/dbtenv/lib/python3.12/site-packages/dbt/cli/requires.py", line 157, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/padmaja/Documents/dbt_learn/dbtenv/lib/python3.12/site-packages/dbt/cli/requires.py", line 308, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/padmaja/Documents/dbt_learn/dbtenv/lib/python3.12/site-packages/dbt/cli/requires.py", line 353, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/padmaja/Documents/dbt_learn/dbtenv/lib/python3.12/site-packages/dbt/cli/requires.py", line 400, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/padmaja/Documents/dbt_learn/dbtenv/lib/python3.12/site-packages/dbt/cli/requires.py", line 417, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/padmaja/Documents/dbt_learn/dbtenv/lib/python3.12/site-packages/dbt/cli/main.py", line 641, in run
+    results = task.run()
+              ^^^^^^^^^^
+  File "/Users/padmaja/Documents/dbt_learn/dbtenv/lib/python3.12/site-packages/dbt/task/runnable.py", line 759, in run
+    self._runtime_initialize()
+  File "/Users/padmaja/Documents/dbt_learn/dbtenv/lib/python3.12/site-packages/dbt/task/compile.py", line 147, in _runtime_initialize
+    super()._runtime_initialize()
+  File "/Users/padmaja/Documents/dbt_learn/dbtenv/lib/python3.12/site-packages/dbt/task/runnable.py", line 231, in _runtime_initialize
+    self.job_queue = self.get_graph_queue()
+                     ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/padmaja/Documents/dbt_learn/dbtenv/lib/python3.12/site-packages/dbt/task/runnable.py", line 221, in get_graph_queue
+    return selector.get_graph_queue(spec, preserve_edges)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/padmaja/Documents/dbt_learn/dbtenv/lib/python3.12/site-packages/dbt/graph/selector.py", line 383, in get_graph_queue
+    selected_nodes = self.get_selected(spec)
+                     ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/padmaja/Documents/dbt_learn/dbtenv/lib/python3.12/site-packages/dbt/graph/selector.py", line 371, in get_selected
+    selected_nodes, indirect_only = self.select_nodes(
+                                    ^^^^^^^^^^^^^^^^^^
+  File "/Users/padmaja/Documents/dbt_learn/dbtenv/lib/python3.12/site-packages/dbt/graph/selector.py", line 191, in select_nodes
+    direct_nodes, indirect_nodes = self.select_nodes_recursively(
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/padmaja/Documents/dbt_learn/dbtenv/lib/python3.12/site-packages/dbt/graph/selector.py", line 156, in select_nodes_recursively
+    self.select_nodes_recursively(spec=component, warn_on_no_nodes=warn_on_no_nodes)
+  File "/Users/padmaja/Documents/dbt_learn/dbtenv/lib/python3.12/site-packages/dbt/graph/selector.py", line 156, in select_nodes_recursively
+    self.select_nodes_recursively(spec=component, warn_on_no_nodes=warn_on_no_nodes)
+  File "/Users/padmaja/Documents/dbt_learn/dbtenv/lib/python3.12/site-packages/dbt/graph/selector.py", line 156, in select_nodes_recursively
+    self.select_nodes_recursively(spec=component, warn_on_no_nodes=warn_on_no_nodes)
+  File "/Users/padmaja/Documents/dbt_learn/dbtenv/lib/python3.12/site-packages/dbt/graph/selector.py", line 153, in select_nodes_recursively
+    direct_nodes, indirect_nodes = self.get_nodes_from_criteria(spec)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/padmaja/Documents/dbt_learn/dbtenv/lib/python3.12/site-packages/dbt/graph/selector.py", line 95, in get_nodes_from_criteria
+    collected = self.select_included(nodes, spec)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/padmaja/Documents/dbt_learn/dbtenv/lib/python3.12/site-packages/dbt/graph/selector.py", line 81, in select_included
+    return set(method.search(included_nodes, spec.value))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/padmaja/Documents/dbt_learn/dbtenv/lib/python3.12/site-packages/dbt/graph/selector_methods.py", line 497, in search
+    paths = set(p.relative_to(root) for p in root.glob(selector))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/padmaja/Documents/dbt_learn/dbtenv/lib/python3.12/site-packages/dbt/graph/selector_methods.py", line 497, in <genexpr>
+    paths = set(p.relative_to(root) for p in root.glob(selector))
+                                             ^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/lib/python3.12/pathlib.py", line 1090, in glob
+    raise NotImplementedError("Non-relative patterns are unsupported")
+NotImplementedError: Non-relative patterns are unsupported
+
+[0m18:03:44.855196 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.4402993, "process_in_blocks": "0", "process_kernel_time": 0.153461, "process_mem_max_rss": "149749760", "process_out_blocks": "0", "process_user_time": 0.784999}
+[0m18:03:44.855481 [debug] [MainThread]: Command `dbt run` failed at 18:03:44.855449 after 0.44 seconds
+[0m18:03:44.855602 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bf01d90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c36ecf0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d5e5a30>]}
+[0m18:03:44.855703 [debug] [MainThread]: Flushing usage events
+[0m18:03:45.106156 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:07:49.618379 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b406ed0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e5d9df0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e5d9ac0>]}
+
+
+============================== 18:07:49.620845 | 6902a43f-9f09-4f57-baaf-3a2e3a065849 ==============================
+[0m18:07:49.620845 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m18:07:49.621104 [debug] [MainThread]: running dbt with arguments {'profiles_dir': '/Users/padmaja/.dbt', 'log_format': 'default', 'fail_fast': 'False', 'static_parser': 'True', 'debug': 'False', 'empty': 'False', 'warn_error': 'None', 'target_path': 'None', 'version_check': 'True', 'send_anonymous_usage_stats': 'True', 'cache_selected_only': 'False', 'use_experimental_parser': 'False', 'no_print': 'None', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'write_json': 'True', 'invocation_command': 'dbt run --select raw_customers', 'introspect': 'True', 'log_path': '/Users/padmaja/Documents/dbt_learn/dbt_learn_repos/logs', 'quiet': 'False', 'printer_width': '80', 'hints_enabled': 'True', 'partial_parse': 'True', 'use_colors': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1'}
+[0m18:07:49.621257 [debug] [MainThread]: Tracking: tracking
+[0m18:07:49.713587 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m18:07:49.713833 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m18:07:49.713959 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m18:07:49.805462 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '6902a43f-9f09-4f57-baaf-3a2e3a065849', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10eef5580>]}
+[0m18:07:49.826430 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '6902a43f-9f09-4f57-baaf-3a2e3a065849', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ea83e60>]}
+[0m18:07:49.826946 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m18:07:49.873898 [debug] [MainThread]: checksum: 21f657eaad30640defcbb93b5fa054c08a73a45fc3235f6eda1f59162b8fdcf5, vars: {}, profile: dbt_learn_repos, target: dev, version: 1.13.0b1
+[0m18:07:49.969933 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m18:07:49.970107 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m18:07:49.970198 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m18:07:49.973612 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '6902a43f-9f09-4f57-baaf-3a2e3a065849', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b71c770>]}
+[0m18:07:50.016749 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/manifest.json
+[0m18:07:50.017876 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/semantic_manifest.json
+[0m18:07:50.027430 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/osi_document.json
+[0m18:07:50.032270 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '6902a43f-9f09-4f57-baaf-3a2e3a065849', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ffa4200>]}
+[0m18:07:50.032430 [info ] [MainThread]: Found 4 models, 4 data tests, 563 macros
+[0m18:07:50.032552 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '6902a43f-9f09-4f57-baaf-3a2e3a065849', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10fd8bdd0>]}
+[0m18:07:50.033059 [warn ] [MainThread]: [[33mWARNING[0m]: Nothing to do. Try checking your model configs and model specification args
+[0m18:07:50.033804 [debug] [MainThread]: Command end result
+[0m18:07:50.047423 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/manifest.json
+[0m18:07:50.048379 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/semantic_manifest.json
+[0m18:07:50.049069 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/osi_document.json
+[0m18:07:50.050375 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/run_results.json
+[0m18:07:50.052092 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 0.470165, "process_in_blocks": "0", "process_kernel_time": 0.162406, "process_mem_max_rss": "149733376", "process_out_blocks": "0", "process_user_time": 0.797562}
+[0m18:07:50.052320 [debug] [MainThread]: Command `dbt run` succeeded at 18:07:50.052288 after 0.47 seconds
+[0m18:07:50.052450 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e38dc70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d366630>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10db0d310>]}
+[0m18:07:50.052560 [debug] [MainThread]: Flushing usage events
+[0m18:07:50.344279 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:12:59.455302 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a531970>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a434290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bb6db50>]}
+
+
+============================== 18:12:59.457738 | 3a28fda6-8f2a-46d1-b14f-6bd9c97ab9fa ==============================
+[0m18:12:59.457738 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m18:12:59.457981 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'log_cache_events': 'False', 'warn_error': 'None', 'write_json': 'True', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'no_print': 'None', 'send_anonymous_usage_stats': 'True', 'debug': 'False', 'quiet': 'False', 'invocation_command': 'dbt run --select raw_customers', 'log_path': '/Users/padmaja/Documents/dbt_learn/dbt_learn_repos/logs', 'use_experimental_parser': 'False', 'hints_enabled': 'True', 'printer_width': '80', 'empty': 'False', 'profiles_dir': '/Users/padmaja/.dbt', 'version_check': 'True', 'indirect_selection': 'eager', 'partial_parse': 'True', 'use_colors': 'True', 'fail_fast': 'False', 'introspect': 'True', 'target_path': 'None', 'cache_selected_only': 'False', 'static_parser': 'True'}
+[0m18:12:59.458132 [debug] [MainThread]: Tracking: tracking
+[0m18:12:59.540212 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m18:12:59.540477 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m18:12:59.540578 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m18:12:59.631987 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '3a28fda6-8f2a-46d1-b14f-6bd9c97ab9fa', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c45bce0>]}
+[0m18:12:59.652362 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '3a28fda6-8f2a-46d1-b14f-6bd9c97ab9fa', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b00fda0>]}
+[0m18:12:59.652896 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m18:12:59.699268 [debug] [MainThread]: checksum: 21f657eaad30640defcbb93b5fa054c08a73a45fc3235f6eda1f59162b8fdcf5, vars: {}, profile: dbt_learn_repos, target: dev, version: 1.13.0b1
+[0m18:12:59.793583 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m18:12:59.793839 [debug] [MainThread]: Partial parsing: updated file: dbt_learn_repos://models/example/raw_customers.sql
+[0m18:12:59.889960 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '3a28fda6-8f2a-46d1-b14f-6bd9c97ab9fa', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d6a0140>]}
+[0m18:12:59.922711 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/manifest.json
+[0m18:12:59.924343 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/semantic_manifest.json
+[0m18:12:59.934139 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/osi_document.json
+[0m18:12:59.939185 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '3a28fda6-8f2a-46d1-b14f-6bd9c97ab9fa', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d6f1040>]}
+[0m18:12:59.939354 [info ] [MainThread]: Found 4 models, 4 data tests, 563 macros
+[0m18:12:59.939475 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '3a28fda6-8f2a-46d1-b14f-6bd9c97ab9fa', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c3cddc0>]}
+[0m18:12:59.940042 [info ] [MainThread]: 
+[0m18:12:59.940161 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m18:12:59.940250 [info ] [MainThread]: 
+[0m18:12:59.940424 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m18:12:59.940734 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_DEMO_DB'
+[0m18:12:59.945844 [debug] [ThreadPool]: Using snowflake connection "list_DEMO_DB"
+[0m18:12:59.945961 [debug] [ThreadPool]: On list_DEMO_DB: show terse schemas in database DEMO_DB
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "dbt_learn_repos", "target_name": "dev", "connection_name": "list_DEMO_DB"} */
+[0m18:12:59.946054 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m18:13:00.894740 [debug] [ThreadPool]: SQL status: SUCCESS 6 in 0.948 seconds
+[0m18:13:00.905611 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_DEMO_DB, now list_DEMO_DB_PUBLIC)
+[0m18:13:00.915140 [debug] [ThreadPool]: Using snowflake connection "list_DEMO_DB_PUBLIC"
+[0m18:13:00.915392 [debug] [ThreadPool]: On list_DEMO_DB_PUBLIC: show objects in DEMO_DB.PUBLIC
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "dbt_learn_repos", "target_name": "dev", "connection_name": "list_DEMO_DB_PUBLIC"} */;
+[0m18:13:01.090483 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.175 seconds
+[0m18:13:01.095390 [debug] [ThreadPool]: Using snowflake connection "list_DEMO_DB_PUBLIC"
+[0m18:13:01.095645 [debug] [ThreadPool]: On list_DEMO_DB_PUBLIC: show user functions in DEMO_DB.PUBLIC
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "dbt_learn_repos", "target_name": "dev", "connection_name": "list_DEMO_DB_PUBLIC"} */
+[0m18:13:01.193193 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.097 seconds
+[0m18:13:01.198093 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '3a28fda6-8f2a-46d1-b14f-6bd9c97ab9fa', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d53d340>]}
+[0m18:13:01.211098 [debug] [Thread-1 (]: Began running node model.dbt_learn_repos.raw_customers
+[0m18:13:01.211914 [info ] [Thread-1 (]: 1 of 1 START sql view model PUBLIC.raw_customers ............................... [RUN]
+[0m18:13:01.212467 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_DEMO_DB_PUBLIC, now model.dbt_learn_repos.raw_customers)
+[0m18:13:01.212745 [debug] [Thread-1 (]: Began compiling node model.dbt_learn_repos.raw_customers
+[0m18:13:01.217208 [debug] [Thread-1 (]: Writing injected SQL for node "model.dbt_learn_repos.raw_customers"
+[0m18:13:01.218062 [debug] [Thread-1 (]: Began executing node model.dbt_learn_repos.raw_customers
+[0m18:13:01.236919 [debug] [Thread-1 (]: Writing runtime sql for node "model.dbt_learn_repos.raw_customers"
+[0m18:13:01.237482 [debug] [Thread-1 (]: Using snowflake connection "model.dbt_learn_repos.raw_customers"
+[0m18:13:01.237656 [debug] [Thread-1 (]: On model.dbt_learn_repos.raw_customers: create or replace   view DEMO_DB.PUBLIC.raw_customers
+  
+  
+  
+  
+  as (
+    select * from demo_db.staging.raw_customers
+  )
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "dbt_learn_repos", "target_name": "dev", "node_id": "model.dbt_learn_repos.raw_customers"} */;
+[0m18:13:01.712335 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 0.474 seconds
+[0m18:13:01.737023 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3a28fda6-8f2a-46d1-b14f-6bd9c97ab9fa', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bb9e1e0>]}
+[0m18:13:01.737588 [info ] [Thread-1 (]: 1 of 1 OK created sql view model PUBLIC.raw_customers .......................... [[32mSUCCESS 1[0m in 0.52s]
+[0m18:13:01.737966 [debug] [Thread-1 (]: Finished running node model.dbt_learn_repos.raw_customers
+[0m18:13:01.738922 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m18:13:01.739177 [debug] [MainThread]: Connection 'model.dbt_learn_repos.raw_customers' was left open.
+[0m18:13:01.739375 [debug] [MainThread]: On model.dbt_learn_repos.raw_customers: Close
+[0m18:13:01.870874 [info ] [MainThread]: 
+[0m18:13:01.871990 [info ] [MainThread]: Finished running 1 view model in 0 hours 0 minutes and 1.93 seconds (1.93s).
+[0m18:13:01.873025 [debug] [MainThread]: Command end result
+[0m18:13:01.909775 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/manifest.json
+[0m18:13:01.911236 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/semantic_manifest.json
+[0m18:13:01.912460 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/osi_document.json
+[0m18:13:01.916611 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/run_results.json
+[0m18:13:01.916781 [info ] [MainThread]: 
+[0m18:13:01.916983 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m18:13:01.917114 [info ] [MainThread]: 
+[0m18:13:01.917272 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+[0m18:13:01.919609 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 2.5004058, "process_in_blocks": "0", "process_kernel_time": 0.197315, "process_mem_max_rss": "172523520", "process_out_blocks": "0", "process_user_time": 1.07451}
+[0m18:13:01.919942 [debug] [MainThread]: Command `dbt run` succeeded at 18:13:01.919894 after 2.50 seconds
+[0m18:13:01.920122 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bb6de80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c55ade0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b07fe60>]}
+[0m18:13:01.920289 [debug] [MainThread]: Flushing usage events
+[0m18:13:02.187166 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:23:47.372471 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108ae17f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a11df10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a11daf0>]}
+
+
+============================== 18:23:47.375128 | de70fb09-8c6b-4473-aaea-01ca90ecc96d ==============================
+[0m18:23:47.375128 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m18:23:47.375377 [debug] [MainThread]: running dbt with arguments {'invocation_command': 'dbt run --select customer_snapshot', 'maximum_seed_size_mib': '1', 'no_print': 'None', 'printer_width': '80', 'log_cache_events': 'False', 'target_path': 'None', 'empty': 'False', 'hints_enabled': 'True', 'send_anonymous_usage_stats': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': '/Users/padmaja/Documents/dbt_learn/dbt_learn_repos/logs', 'debug': 'False', 'quiet': 'False', 'log_format': 'default', 'use_colors': 'True', 'write_json': 'True', 'indirect_selection': 'eager', 'version_check': 'True', 'profiles_dir': '/Users/padmaja/.dbt', 'cache_selected_only': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'introspect': 'True', 'static_parser': 'True', 'use_experimental_parser': 'False', 'warn_error': 'None'}
+[0m18:23:47.375526 [debug] [MainThread]: Tracking: tracking
+[0m18:23:47.472798 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m18:23:47.473019 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m18:23:47.473122 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m18:23:47.562061 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'de70fb09-8c6b-4473-aaea-01ca90ecc96d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a5c4cb0>]}
+[0m18:23:47.582314 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'de70fb09-8c6b-4473-aaea-01ca90ecc96d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a9fc620>]}
+[0m18:23:47.582842 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m18:23:47.637220 [debug] [MainThread]: checksum: 21f657eaad30640defcbb93b5fa054c08a73a45fc3235f6eda1f59162b8fdcf5, vars: {}, profile: dbt_learn_repos, target: dev, version: 1.13.0b1
+[0m18:23:47.731099 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 1 files added, 0 files changed.
+[0m18:23:47.731325 [debug] [MainThread]: Partial parsing: added file: dbt_learn_repos://models/snapshots/customer_snapshot.sql
+[0m18:23:47.801976 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Compilation Error in model customer_snapshot (models/snapshots/customer_snapshot.sql)
+  Encountered unknown tag 'snapshot'.
+    line 1
+      {% snapshot customers_snapshot %}
+[0m18:23:47.803721 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.47201508, "process_in_blocks": "0", "process_kernel_time": 0.17137, "process_mem_max_rss": "151502848", "process_out_blocks": "0", "process_user_time": 0.78826}
+[0m18:23:47.804415 [debug] [MainThread]: Command `dbt run` failed at 18:23:47.804377 after 0.47 seconds
+[0m18:23:47.804554 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109ed1c70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10babc560>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ba9e540>]}
+[0m18:23:47.804674 [debug] [MainThread]: Flushing usage events
+[0m18:23:48.045958 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:25:12.198312 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10964a330>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1096c9df0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1096c9970>]}
+
+
+============================== 18:25:12.201322 | 3ca21a06-a2e3-4742-8e8c-30fc6aaac32e ==============================
+[0m18:25:12.201322 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m18:25:12.201589 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'debug': 'False', 'hints_enabled': 'True', 'version_check': 'True', 'invocation_command': 'dbt snapshot --select customers_snapshot', 'log_cache_events': 'False', 'warn_error': 'None', 'indirect_selection': 'eager', 'log_path': '/Users/padmaja/Documents/dbt_learn/dbt_learn_repos/logs', 'target_path': 'None', 'printer_width': '80', 'use_experimental_parser': 'False', 'log_format': 'default', 'profiles_dir': '/Users/padmaja/.dbt', 'static_parser': 'True', 'maximum_seed_size_mib': '1', 'use_colors': 'True', 'no_print': 'None', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'partial_parse': 'True', 'introspect': 'True', 'empty': 'False'}
+[0m18:25:12.201759 [debug] [MainThread]: Tracking: tracking
+[0m18:25:12.299483 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m18:25:12.299759 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m18:25:12.299867 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m18:25:12.395423 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '3ca21a06-a2e3-4742-8e8c-30fc6aaac32e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109b235c0>]}
+[0m18:25:12.417479 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '3ca21a06-a2e3-4742-8e8c-30fc6aaac32e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109f839b0>]}
+[0m18:25:12.418126 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m18:25:12.467508 [debug] [MainThread]: checksum: 21f657eaad30640defcbb93b5fa054c08a73a45fc3235f6eda1f59162b8fdcf5, vars: {}, profile: dbt_learn_repos, target: dev, version: 1.13.0b1
+[0m18:25:12.566480 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 1 files added, 0 files changed.
+[0m18:25:12.566735 [debug] [MainThread]: Partial parsing: added file: dbt_learn_repos://models/snapshots/customer_snapshot.sql
+[0m18:25:12.639198 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Compilation Error in model customer_snapshot (models/snapshots/customer_snapshot.sql)
+  Encountered unknown tag 'snapshot'.
+    line 1
+      {% snapshot customers_snapshot %}
+[0m18:25:12.640966 [debug] [MainThread]: Resource report: {"command_name": "snapshot", "command_success": false, "command_wall_clock_time": 0.4857402, "process_in_blocks": "0", "process_kernel_time": 0.176718, "process_mem_max_rss": "151502848", "process_out_blocks": "0", "process_user_time": 0.816785}
+[0m18:25:12.641930 [debug] [MainThread]: Command `dbt snapshot` failed at 18:25:12.641890 after 0.49 seconds
+[0m18:25:12.642080 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109343a40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10af36660>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b083b00>]}
+[0m18:25:12.642206 [debug] [MainThread]: Flushing usage events
+[0m18:25:12.913002 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:26:03.600188 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1097df740>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a299c10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a2997f0>]}
+
+
+============================== 18:26:03.602664 | 80afd699-9dab-4519-a067-f066392ce11a ==============================
+[0m18:26:03.602664 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m18:26:03.602899 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'log_cache_events': 'False', 'target_path': 'None', 'log_path': '/Users/padmaja/Documents/dbt_learn/dbt_learn_repos/logs', 'debug': 'False', 'quiet': 'False', 'hints_enabled': 'True', 'no_print': 'None', 'use_experimental_parser': 'False', 'partial_parse': 'True', 'maximum_seed_size_mib': '1', 'version_check': 'True', 'empty': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt snapshot --select customers_snapshot', 'introspect': 'True', 'profiles_dir': '/Users/padmaja/.dbt', 'cache_selected_only': 'False', 'indirect_selection': 'eager', 'static_parser': 'True', 'use_colors': 'True', 'printer_width': '80', 'write_json': 'True', 'warn_error': 'None', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True'}
+[0m18:26:03.603061 [debug] [MainThread]: Tracking: tracking
+[0m18:26:03.696610 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m18:26:03.696919 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m18:26:03.697050 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m18:26:03.789790 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '80afd699-9dab-4519-a067-f066392ce11a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a1cc590>]}
+[0m18:26:03.810867 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '80afd699-9dab-4519-a067-f066392ce11a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a3c1670>]}
+[0m18:26:03.811491 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m18:26:03.858787 [debug] [MainThread]: checksum: 21f657eaad30640defcbb93b5fa054c08a73a45fc3235f6eda1f59162b8fdcf5, vars: {}, profile: dbt_learn_repos, target: dev, version: 1.13.0b1
+[0m18:26:03.955549 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 1 files added, 0 files changed.
+[0m18:26:03.955781 [debug] [MainThread]: Partial parsing: added file: dbt_learn_repos://models/snapshots/customers_snapshot.sql
+[0m18:26:04.024970 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Compilation Error in model customers_snapshot (models/snapshots/customers_snapshot.sql)
+  Encountered unknown tag 'snapshot'.
+    line 1
+      {% snapshot customers_snapshot %}
+[0m18:26:04.026705 [debug] [MainThread]: Resource report: {"command_name": "snapshot", "command_success": false, "command_wall_clock_time": 0.46251088, "process_in_blocks": "0", "process_kernel_time": 0.165872, "process_mem_max_rss": "151289856", "process_out_blocks": "0", "process_user_time": 0.801694}
+[0m18:26:04.027443 [debug] [MainThread]: Command `dbt snapshot` failed at 18:26:04.027402 after 0.46 seconds
+[0m18:26:04.027588 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a049c70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bc37440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bc0e4b0>]}
+[0m18:26:04.027708 [debug] [MainThread]: Flushing usage events
+[0m18:26:04.238180 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:28:29.298114 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a32d3d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b965b80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b965820>]}
+
+
+============================== 18:28:29.300688 | 84428eb6-d226-4a96-b801-9d1df1718c08 ==============================
+[0m18:28:29.300688 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m18:28:29.300918 [debug] [MainThread]: running dbt with arguments {'warn_error': 'None', 'maximum_seed_size_mib': '1', 'indirect_selection': 'eager', 'empty': 'False', 'target_path': 'None', 'use_colors': 'True', 'introspect': 'True', 'profiles_dir': '/Users/padmaja/.dbt', 'write_json': 'True', 'debug': 'False', 'use_experimental_parser': 'False', 'partial_parse': 'True', 'hints_enabled': 'True', 'log_format': 'default', 'quiet': 'False', 'log_cache_events': 'False', 'printer_width': '80', 'send_anonymous_usage_stats': 'True', 'invocation_command': 'dbt snapshot --select customers_snapshot', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'static_parser': 'True', 'version_check': 'True', 'log_path': '/Users/padmaja/Documents/dbt_learn/dbt_learn_repos/logs', 'cache_selected_only': 'False'}
+[0m18:28:29.301066 [debug] [MainThread]: Tracking: tracking
+[0m18:28:29.392124 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m18:28:29.392390 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m18:28:29.392496 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m18:28:29.485102 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '84428eb6-d226-4a96-b801-9d1df1718c08', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b9901d0>]}
+[0m18:28:29.506098 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '84428eb6-d226-4a96-b801-9d1df1718c08', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bed1880>]}
+[0m18:28:29.506643 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m18:28:29.557082 [debug] [MainThread]: checksum: 21f657eaad30640defcbb93b5fa054c08a73a45fc3235f6eda1f59162b8fdcf5, vars: {}, profile: dbt_learn_repos, target: dev, version: 1.13.0b1
+[0m18:28:29.653245 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 1 files added, 0 files changed.
+[0m18:28:29.653516 [debug] [MainThread]: Partial parsing: added file: dbt_learn_repos://snapshots/customers_snapshot.sql
+[0m18:28:29.761565 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '84428eb6-d226-4a96-b801-9d1df1718c08', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1095c9460>]}
+[0m18:28:29.798994 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/manifest.json
+[0m18:28:29.800607 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/semantic_manifest.json
+[0m18:28:29.811452 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/osi_document.json
+[0m18:28:29.817318 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '84428eb6-d226-4a96-b801-9d1df1718c08', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d3ecf80>]}
+[0m18:28:29.817513 [info ] [MainThread]: Found 4 models, 4 data tests, 1 snapshot, 563 macros
+[0m18:28:29.817641 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '84428eb6-d226-4a96-b801-9d1df1718c08', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d311610>]}
+[0m18:28:29.818244 [info ] [MainThread]: 
+[0m18:28:29.818364 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m18:28:29.818453 [info ] [MainThread]: 
+[0m18:28:29.818634 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m18:28:29.818975 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_DEMO_DB'
+[0m18:28:29.824575 [debug] [ThreadPool]: Using snowflake connection "list_DEMO_DB"
+[0m18:28:29.824700 [debug] [ThreadPool]: On list_DEMO_DB: show terse schemas in database DEMO_DB
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "dbt_learn_repos", "target_name": "dev", "connection_name": "list_DEMO_DB"} */
+[0m18:28:29.824794 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m18:28:30.946326 [debug] [ThreadPool]: SQL status: SUCCESS 6 in 1.121 seconds
+[0m18:28:30.951270 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_DEMO_DB, now create_DEMO_DB_snapshots)
+[0m18:28:30.951638 [debug] [ThreadPool]: Creating schema "database: "DEMO_DB"
+schema: "snapshots"
+"
+[0m18:28:30.954006 [debug] [ThreadPool]: Using snowflake connection "create_DEMO_DB_snapshots"
+[0m18:28:30.954185 [debug] [ThreadPool]: On create_DEMO_DB_snapshots: create schema if not exists DEMO_DB.snapshots
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "dbt_learn_repos", "target_name": "dev", "connection_name": "create_DEMO_DB_snapshots"} */
+[0m18:28:31.150347 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.196 seconds
+[0m18:28:31.157544 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_DEMO_DB_snapshots, now list_DEMO_DB_snapshots)
+[0m18:28:31.168316 [debug] [ThreadPool]: Using snowflake connection "list_DEMO_DB_snapshots"
+[0m18:28:31.168495 [debug] [ThreadPool]: On list_DEMO_DB_snapshots: show objects in DEMO_DB.snapshots
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "dbt_learn_repos", "target_name": "dev", "connection_name": "list_DEMO_DB_snapshots"} */;
+[0m18:28:31.458360 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.289 seconds
+[0m18:28:31.467309 [debug] [ThreadPool]: Using snowflake connection "list_DEMO_DB_snapshots"
+[0m18:28:31.467589 [debug] [ThreadPool]: On list_DEMO_DB_snapshots: show user functions in DEMO_DB.snapshots
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "dbt_learn_repos", "target_name": "dev", "connection_name": "list_DEMO_DB_snapshots"} */
+[0m18:28:31.695865 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.228 seconds
+[0m18:28:31.698937 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_DEMO_DB_snapshots, now list_DEMO_DB_PUBLIC)
+[0m18:28:31.700447 [debug] [ThreadPool]: Using snowflake connection "list_DEMO_DB_PUBLIC"
+[0m18:28:31.700742 [debug] [ThreadPool]: On list_DEMO_DB_PUBLIC: show objects in DEMO_DB.PUBLIC
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "dbt_learn_repos", "target_name": "dev", "connection_name": "list_DEMO_DB_PUBLIC"} */;
+[0m18:28:31.818067 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 0.117 seconds
+[0m18:28:31.822563 [debug] [ThreadPool]: Using snowflake connection "list_DEMO_DB_PUBLIC"
+[0m18:28:31.822945 [debug] [ThreadPool]: On list_DEMO_DB_PUBLIC: show user functions in DEMO_DB.PUBLIC
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "dbt_learn_repos", "target_name": "dev", "connection_name": "list_DEMO_DB_PUBLIC"} */
+[0m18:28:32.278460 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.455 seconds
+[0m18:28:32.282326 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '84428eb6-d226-4a96-b801-9d1df1718c08', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c242090>]}
+[0m18:28:32.284762 [debug] [Thread-1 (]: Began running node snapshot.dbt_learn_repos.customers_snapshot
+[0m18:28:32.285270 [info ] [Thread-1 (]: 1 of 1 START snapshot snapshots.customers_snapshot ............................. [RUN]
+[0m18:28:32.285703 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_DEMO_DB_PUBLIC, now snapshot.dbt_learn_repos.customers_snapshot)
+[0m18:28:32.286014 [debug] [Thread-1 (]: Began compiling node snapshot.dbt_learn_repos.customers_snapshot
+[0m18:28:32.291957 [debug] [Thread-1 (]: Writing injected SQL for node "snapshot.dbt_learn_repos.customers_snapshot"
+[0m18:28:32.292882 [debug] [Thread-1 (]: Began executing node snapshot.dbt_learn_repos.customers_snapshot
+[0m18:28:32.322647 [debug] [Thread-1 (]: Using snowflake connection "snapshot.dbt_learn_repos.customers_snapshot"
+[0m18:28:32.322888 [debug] [Thread-1 (]: On snapshot.dbt_learn_repos.customers_snapshot: select * from (
+        
+    
+
+    select *,
+        md5(coalesce(cast(customer_id as varchar ), '')
+         || '|' || coalesce(cast(updated_at as varchar ), '')
+        ) as dbt_scd_id,
+        updated_at as dbt_updated_at,
+        updated_at as dbt_valid_from,
+        
+  
+  coalesce(nullif(updated_at, updated_at), null)
+  as dbt_valid_to
+from (
+        
+
+  select * from DEMO_DB.PUBLIC.raw_customers
+    ) sbq
+
+
+
+    ) as __dbt_sbq
+    where false
+    limit 0
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "dbt_learn_repos", "target_name": "dev", "node_id": "snapshot.dbt_learn_repos.customers_snapshot"} */
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "dbt_learn_repos", "target_name": "dev", "node_id": "snapshot.dbt_learn_repos.customers_snapshot"} */
+[0m18:28:33.077008 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.754 seconds
+[0m18:28:33.084114 [debug] [Thread-1 (]: Using snowflake connection "snapshot.dbt_learn_repos.customers_snapshot"
+[0m18:28:33.084511 [debug] [Thread-1 (]: On snapshot.dbt_learn_repos.customers_snapshot: select * from (
+        select to_timestamp_ntz(convert_timezone('UTC', current_timestamp())) as dbt_snapshot_time
+    ) as __dbt_sbq
+    where false
+    limit 0
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "dbt_learn_repos", "target_name": "dev", "node_id": "snapshot.dbt_learn_repos.customers_snapshot"} */
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "dbt_learn_repos", "target_name": "dev", "node_id": "snapshot.dbt_learn_repos.customers_snapshot"} */
+[0m18:28:33.177498 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.092 seconds
+[0m18:28:33.178787 [debug] [Thread-1 (]: Writing runtime sql for node "snapshot.dbt_learn_repos.customers_snapshot"
+[0m18:28:33.180169 [debug] [Thread-1 (]: Using snowflake connection "snapshot.dbt_learn_repos.customers_snapshot"
+[0m18:28:33.180530 [debug] [Thread-1 (]: On snapshot.dbt_learn_repos.customers_snapshot: create or replace transient table DEMO_DB.snapshots.customers_snapshot
+    
+    
+    
+    
+    
+
+    as (
+    
+
+    select *,
+        md5(coalesce(cast(customer_id as varchar ), '')
+         || '|' || coalesce(cast(updated_at as varchar ), '')
+        ) as dbt_scd_id,
+        updated_at as dbt_updated_at,
+        updated_at as dbt_valid_from,
+        
+  
+  coalesce(nullif(updated_at, updated_at), null)
+  as dbt_valid_to
+from (
+        
+
+  select * from DEMO_DB.PUBLIC.raw_customers
+    ) sbq
+
+
+
+    )
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "dbt_learn_repos", "target_name": "dev", "node_id": "snapshot.dbt_learn_repos.customers_snapshot"} */;
+[0m18:28:34.017440 [debug] [Thread-1 (]: SQL status: SUCCESS 2 in 0.836 seconds
+[0m18:28:34.039680 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '84428eb6-d226-4a96-b801-9d1df1718c08', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b992060>]}
+[0m18:28:34.040036 [info ] [Thread-1 (]: 1 of 1 OK snapshotted snapshots.customers_snapshot ............................. [[32mSUCCESS 2[0m in 1.75s]
+[0m18:28:34.040261 [debug] [Thread-1 (]: Finished running node snapshot.dbt_learn_repos.customers_snapshot
+[0m18:28:34.040761 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m18:28:34.040852 [debug] [MainThread]: Connection 'snapshot.dbt_learn_repos.customers_snapshot' was left open.
+[0m18:28:34.040935 [debug] [MainThread]: On snapshot.dbt_learn_repos.customers_snapshot: Close
+[0m18:28:34.164013 [info ] [MainThread]: 
+[0m18:28:34.164487 [info ] [MainThread]: Finished running 1 snapshot in 0 hours 0 minutes and 4.35 seconds (4.35s).
+[0m18:28:34.165095 [debug] [MainThread]: Command end result
+[0m18:28:34.187078 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/manifest.json
+[0m18:28:34.188301 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/semantic_manifest.json
+[0m18:28:34.189166 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/osi_document.json
+[0m18:28:34.192068 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/padmaja/Documents/dbt_learn/dbt_learn_repos/target/run_results.json
+[0m18:28:34.192184 [info ] [MainThread]: 
+[0m18:28:34.192336 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m18:28:34.192438 [info ] [MainThread]: 
+[0m18:28:34.192557 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+[0m18:28:34.194492 [debug] [MainThread]: Resource report: {"command_name": "snapshot", "command_success": true, "command_wall_clock_time": 4.934751, "process_in_blocks": "0", "process_kernel_time": 0.197077, "process_mem_max_rss": "171933696", "process_out_blocks": "0", "process_user_time": 1.12453}
+[0m18:28:34.194736 [debug] [MainThread]: Command `dbt snapshot` succeeded at 18:28:34.194700 after 4.94 seconds
+[0m18:28:34.194878 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b965b50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109afdfa0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109afc170>]}
+[0m18:28:34.195011 [debug] [MainThread]: Flushing usage events
+[0m18:28:34.478646 [debug] [MainThread]: An error was encountered while trying to flush usage events
